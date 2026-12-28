@@ -1,6 +1,8 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import App from './App.tsx'
+import '@fontsource/inter/400.css'
+import '@fontsource/gaegu/400.css'
 import './styles/tokens.css'
 import './index.css'
 

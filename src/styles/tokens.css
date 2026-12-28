@@ -5,6 +5,31 @@
   --color-text-muted: #6B5B4E;
   --color-disabled: #D3CBB9;
   --color-accent: #5F7350;
+
+  --space-4: 4px;
+  --space-8: 8px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --space-48: 48px;
+  --space-64: 64px;
+
+  --radius-12: 12px;
+  --radius-16: 16px;
+  --radius-24: 24px;
+  --radius-32: 32px;
+
+  --text-12: 12px;
+  --text-14: 14px;
+  --text-16: 16px;
+  --text-24: 24px;
+  --text-32: 32px;
+  --text-48: 48px;
+  --text-96: 96px;
+
+  --font-body: 'Inter', sans-serif;
+  --font-hand: 'Gaegu', cursive;
 }
 
 [data-theme="blue-hour"] {
