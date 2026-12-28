@@ -1,0 +1,17 @@
+:root {
+  --color-bg: #E8E4D6;
+  --color-surface: #FBF8F1;
+  --color-text: #3D2C22;
+  --color-text-muted: #6B5B4E;
+  --color-disabled: #D3CBB9;
+  --color-accent: #5F7350;
+}
+
+[data-theme="blue-hour"] {
+  --color-bg: #252F47;
+  --color-surface: #34405C;
+  --color-text: #EEF0F6;
+  --color-text-muted: #B4BDD2;
+  --color-disabled: #4C5975;
+  --color-accent: #A9BCE0;
+}
